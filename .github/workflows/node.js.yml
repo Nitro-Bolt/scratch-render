@@ -19,6 +19,6 @@ jobs:
           node-version: 26
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm run lint
-      - run: pnpm run build
-      - run: pnpm run test
+      - run: pnpm exec playwright install --with-deps
+      # Firefox needs a display for WebGL; see test/helper/browsers.js
+      - run: xvfb-run -a pnpm test

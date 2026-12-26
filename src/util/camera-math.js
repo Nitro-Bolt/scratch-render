@@ -6,4 +6,7 @@
  */
 const multiplyTransformComponent = (value, coefficient) => (coefficient === 0 ? 0 : value * coefficient);
 
-module.exports = multiplyTransformComponent;
+const hasCameraTransform = camera => Boolean(camera &&
+    (camera.x !== 0 || camera.y !== 0 || camera.direction !== 90 || camera.zoom !== 100));
+
+module.exports = {multiplyTransformComponent, hasCameraTransform};

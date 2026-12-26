@@ -13,8 +13,8 @@ npm-*
 /.idea
 
 # Build
-/dist
 /playground
+/dist/
 
 # Act
 .secrets
