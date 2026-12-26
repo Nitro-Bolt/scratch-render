@@ -53,10 +53,10 @@ importers:
         version: 1.66.1
       scratch-storage:
         specifier: github:Nitro-Bolt/scratch-storage#develop
-        version: https://codeload.github.com/Nitro-Bolt/scratch-storage/tar.gz/d6e9b2c0b72f9f63e9ab28069bf2eac5a8a6df3b(webpack@5.114.4)
+        version: https://codeload.github.com/Nitro-Bolt/scratch-storage/tar.gz/c106abef0e53ade34c31145202d82843b63a5ac8(webpack@5.114.4)
       scratch-vm:
         specifier: github:TurboWarp/scratch-vm#develop
-        version: https://codeload.github.com/TurboWarp/scratch-vm/tar.gz/7ae9e62d56d1d4363e0d6eaa40f51c4ebe0e0a55(@turbowarp/scratch-svg-renderer@2.0.1(@turbowarp/scratch-render-fonts@1.0.0))
+        version: https://codeload.github.com/TurboWarp/scratch-vm/tar.gz/50dadddcb9e7ec6cba17ca3a9e1b94f374f522fc(@turbowarp/scratch-svg-renderer@2.0.1(@turbowarp/scratch-render-fonts@1.0.0))
       webpack:
         specifier: ^5.114.1
         version: 5.114.4(webpack-cli@7.3.4)
@@ -1466,16 +1466,16 @@ packages:
   scratch-sb1-converter@0.2.7:
     resolution: {integrity: sha512-MF1NzmRLbgCiq7wiSTuk2C9rQC8uM5Wj7SaYsn1SEMWNK9rtK0uc3LSm8FnEt14QS/1Icx2YgMsUPKR0HaPDdQ==}
 
-  scratch-storage@https://codeload.github.com/Nitro-Bolt/scratch-storage/tar.gz/d6e9b2c0b72f9f63e9ab28069bf2eac5a8a6df3b:
-    resolution: {tarball: https://codeload.github.com/Nitro-Bolt/scratch-storage/tar.gz/d6e9b2c0b72f9f63e9ab28069bf2eac5a8a6df3b}
+  scratch-storage@https://codeload.github.com/Nitro-Bolt/scratch-storage/tar.gz/c106abef0e53ade34c31145202d82843b63a5ac8:
+    resolution: {tarball: https://codeload.github.com/Nitro-Bolt/scratch-storage/tar.gz/c106abef0e53ade34c31145202d82843b63a5ac8}
     version: 1.1.0
     engines: {node: '>=18'}
 
   scratch-translate-extension-languages@1.0.7:
     resolution: {integrity: sha512-6+bQU9iVYv23T8J0SjpV6MTugm0y8myh/4DPgu1BGfccysdkaWzu3MkNGQyQRUlbqAiW9wM7ctfv3USPEkzTgg==}
 
-  scratch-vm@https://codeload.github.com/TurboWarp/scratch-vm/tar.gz/7ae9e62d56d1d4363e0d6eaa40f51c4ebe0e0a55:
-    resolution: {tarball: https://codeload.github.com/TurboWarp/scratch-vm/tar.gz/7ae9e62d56d1d4363e0d6eaa40f51c4ebe0e0a55}
+  scratch-vm@https://codeload.github.com/TurboWarp/scratch-vm/tar.gz/50dadddcb9e7ec6cba17ca3a9e1b94f374f522fc:
+    resolution: {tarball: https://codeload.github.com/TurboWarp/scratch-vm/tar.gz/50dadddcb9e7ec6cba17ca3a9e1b94f374f522fc}
     version: 2.1.46
     peerDependencies:
       '@turbowarp/scratch-svg-renderer': ^2.0.0
@@ -3152,7 +3152,7 @@ snapshots:
       minilog: 3.1.0
       text-encoding: 0.7.0
 
-  scratch-storage@https://codeload.github.com/Nitro-Bolt/scratch-storage/tar.gz/d6e9b2c0b72f9f63e9ab28069bf2eac5a8a6df3b(webpack@5.114.4):
+  scratch-storage@https://codeload.github.com/Nitro-Bolt/scratch-storage/tar.gz/c106abef0e53ade34c31145202d82843b63a5ac8(webpack@5.114.4):
     dependencies:
       '@turbowarp/nanolog': 1.0.1
       worker-loader: 3.0.8(webpack@5.114.4)
@@ -3161,7 +3161,7 @@ snapshots:
 
   scratch-translate-extension-languages@1.0.7: {}
 
-  scratch-vm@https://codeload.github.com/TurboWarp/scratch-vm/tar.gz/7ae9e62d56d1d4363e0d6eaa40f51c4ebe0e0a55(@turbowarp/scratch-svg-renderer@2.0.1(@turbowarp/scratch-render-fonts@1.0.0)):
+  scratch-vm@https://codeload.github.com/TurboWarp/scratch-vm/tar.gz/50dadddcb9e7ec6cba17ca3a9e1b94f374f522fc(@turbowarp/scratch-svg-renderer@2.0.1(@turbowarp/scratch-render-fonts@1.0.0)):
     dependencies:
       '@turbowarp/json': 0.1.2
       '@turbowarp/jszip': 4.0.0
